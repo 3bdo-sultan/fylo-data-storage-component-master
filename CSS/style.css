@@ -1,0 +1,264 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: hsl(229, 57%, 11%) url(../images/bg-desktop.png) no-repeat bottom center / 100% 50%;
+  width: 100%;
+  min-height: 100vh;
+  font-family: raleway, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  width: 70%;
+  max-width: 920px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+main .fylo-card {
+  background-color: hsl(228, 56%, 26%);
+  width: 35%;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  border-radius: 10px;
+  border-top-right-radius: 50px;
+}
+
+main .fylo-card .logo {
+  width: 100%;
+  margin: 0 0 15px 20px;
+}
+
+main .fylo-card .logo img {
+  width: 45%;
+  height: auto;
+}
+
+
+main .fylo-card .items {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  margin-left: 20px;
+}
+
+main .fylo-card .items div{
+  background-color: hsl(229, 57%, 11%);
+  width: 25px;
+  height: 25px;
+  margin-right: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main .fylo-card .items div img {
+  width:20px;
+  height: auto;
+  padding: 2px;
+}
+
+main .fylo-card .items .documents img {
+  padding: 3px;
+}
+
+
+/* first storage card */
+
+main .storage-card {
+  background-color: hsl(228, 56%, 26%);
+  width: 50%;
+  max-width: 540px;
+  border-radius: 6px;
+  padding: 1rem;
+  position: relative;
+}
+
+main .storage-card .box {
+  width: fit-content;
+  background-color: #fff;
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  padding: 8px;
+  position: absolute;
+  top: -25px;
+  right: 20px;
+  white-space: nowrap;
+  border-radius: 4px 4px 0 4px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+main .storage-card .box::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -12px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: #fff #fff transparent transparent;
+}
+
+main .storage-card .box .number {
+  font-size: 1rem;
+  font-weight: 700;
+  color: hsl(229, 57%, 11%);
+  margin-right: 5px;
+}
+
+main .storage-card .box .write {
+  font-weight: 700;
+  font-size: 0.4em;
+  color: hsl(229, 7%, 55%);
+  text-transform: uppercase;
+}
+
+main .storage-card .storage-status {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .6rem;
+}
+
+main .storage-card .storage-status .storage {
+  width: 100%;
+  color: hsl(229, 7%, 55%);
+  font-size: 8px;
+}
+
+main .storage-card .storage-status .storage span {
+  color: hsl(243, 100%, 93%);
+  font-weight: 700;
+}
+
+main .storage-card .storage-status .range {
+  width: 100%;
+  height: 9px;
+  background-color: hsla(229, 57%, 11%, 0.534);
+  border: 1px solid hsl(229, 57%, 11%);
+  border-radius: 60px;
+}
+
+main .storage-card .storage-status .range .progress {
+  width: 81.5%;
+  height: 100%;
+  background-image: linear-gradient( to right, hsl(6, 100%, 80%) , hsl(335, 100%, 65%));
+  border-radius: 60px;
+  position: relative;
+}
+
+main .storage-card .storage-status .range .progress::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0px;
+  width: 7px;
+  height: 7px;
+  background-color: #fff;
+  border-radius: 50%;
+}
+
+main .storage-card .storage-status .gb {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+main .storage-card .storage-status .gb p {
+  color: #fff;
+  font-size: 6px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  body {
+    background: hsl(229, 57%, 11%) url(../images/bg-mobile.png) no-repeat center / cover;
+  }
+
+  main {
+    width: 88%;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px; 
+  }
+
+  main .fylo-card,
+  main .storage-card {
+    width: 100%;
+    max-width: none;
+  }
+
+  main .fylo-card {
+    padding: 2.8rem 1.8rem; 
+  }
+
+  main .fylo-card .logo {
+    margin: 0 0 25px 20px;
+  }
+
+  main .fylo-card .logo img {
+    width: 60%;
+  }
+
+  /* main .fylo-card .items div {
+    width: 18%;
+    height: 36px;
+  } */
+
+  main .fylo-card .items div img {
+    /* width: 2rem; */
+    padding: .3rem;
+  }
+
+  main .fylo-card .items .documents img {
+    width: 2rem;
+    padding: .5rem;
+  }
+
+  main .storage-card {
+    padding: 2rem 1.8rem 3.2rem; 
+  }
+
+  main .storage-card .box {
+    top: auto;
+    bottom: -25px;
+    right: 50%;
+    transform: translateX(50%);
+    border-radius: 10px;
+    padding: 14px 24px;
+  }
+
+  main .storage-card .box::after {
+    display: none;
+  }
+
+  main .storage-card .storage-status .storage  {
+    text-align: center;
+    font-size: .7rem;
+  }
+
+  main .storage-card .storage-status .range {
+    height: .7em;
+  }
+
+  main .storage-card .storage-status .gb p {
+    font-size: .6em;
+  }
+} 
