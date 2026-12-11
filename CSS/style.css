@@ -148,7 +148,7 @@ main .storage-card .storage-status .range {
   width: 100%;
   height: 18px;
   background-color: hsla(229, 57%, 11%, 0.534);
-  border: 2px solid hsl(229, 57%, 11%);
+  padding: 3px;
   border-radius: 60px;
 }
 
@@ -157,18 +157,17 @@ main .storage-card .storage-status .range .progress {
   height: 100%;
   background-image: linear-gradient( to right, hsl(6, 100%, 80%) , hsl(335, 100%, 65%));
   border-radius: 60px;
-  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
 }
 
-main .storage-card .storage-status .range .progress::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  top: 0px;
-  width: 13px;
-  height: 13px;
-  background-color: #fff;
-  border-radius: 50%;
+main .storage-card .storage-status .range .progress .circle {
+width: 13px;
+height: 13px;
+background-color: #fff;
+border-radius: 50%;
+
 }
 
 main .storage-card .storage-status .gb {
@@ -215,13 +214,13 @@ main .storage-card .storage-status .gb p {
     width: 60%;
   }
 
-  /* main .fylo-card .items div {
+  main .fylo-card .items div {
     width: 18%;
     height: 36px;
-  } */
+  } 
 
   main .fylo-card .items div img {
-    /* width: 2rem; */
+    width: 2rem;
     padding: .3rem;
   }
 
@@ -252,9 +251,6 @@ main .storage-card .storage-status .gb p {
     font-size: .7rem;
   }
 
-  main .storage-card .storage-status .range {
-    height: .7em;
-  }
 
   main .storage-card .storage-status .gb p {
     font-size: .6em;
