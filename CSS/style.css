@@ -214,6 +214,10 @@ main .storage-card .storage-status .gb p {
     width: 60%;
   }
 
+  main .fylo-card .items {
+    margin-left: 20px;
+  }
+
   main .fylo-card .items div {
     width: 18%;
     height: 36px;
